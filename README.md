@@ -50,9 +50,11 @@ npx tsx scripts/build.mts work --add --fetch regions.json        # read only reg
 Besides the index, PlanFar keeps copies of answers it gets from the public Overpass API (https://overpass-api.de), which serves OpenStreetMap data. Each copy is one answer to one question, stored under that question and deleted when it expires. Treated as a derived database of OpenStreetMap data under the same licence, the Open Database License 1.0. Its method of making:
 
 - Places around a trip stop: for each layer, every clause of src/filters.ts asked with `(around:<radius>,<lat>,<lng>)`, then `out center <limit>`. Kept 14 days, or 30 days for a named place looked up by name near a point (coordinates rounded to two decimal places).
-- Cable cars, funiculars and lookouts near a summit (aerialway and railway=funicular ways; tourism=viewpoint nodes near the summit). Kept 14 days.
-- An airport by its IATA code (aeroway=aerodrome with that iata tag). Kept 60 days.
-- Whether a point sits on an island, whether two points are joined by a ferry or a sea crossing (place=island, route=ferry). Kept 60 days.
+- Rides near a summit or a stop: aerialway stations and lifts, funicular and rack railways (stations and ways), ferry terminals and ferry routes, within a radius; and tourism=viewpoint nodes near a summit. Kept 14 days.
+- An airport by its IATA code: `nwr["aeroway"="aerodrome"]["iata"="<code>"]`. Kept 60 days.
+- Whether a point is on an island: the areas with place=island or place=islet that contain it. Kept 60 days.
+- Whether two stops share a train or ferry line: route relations with route=train, high_speed or ferry that serve stop positions near both. Kept 60 days.
+- Open sea between two stops: for sample points on the straight line, whether each sits inside a country boundary (boundary=administrative, admin_level=2). Kept 60 days.
 
 An empty answer is kept 15 minutes only. Ask the same questions of any Overpass instance to rebuild the cache.
 
