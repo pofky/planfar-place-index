@@ -1,0 +1,1137 @@
+{
+ "build": "20261211-d1a4e352",
+ "format": 2,
+ "builtAt": "2026-12-12T16:31:35.480Z",
+ "sources": [
+  {
+   "region": "alps",
+   "url": "https://download.geofabrik.de/europe/alps-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:33:59 GMT",
+   "bytes": 2345870730,
+   "exported": 1185978,
+   "kept": {
+    "restaurant": 64864,
+    "attraction": 98330,
+    "landmark": 22964
+   },
+   "unnamed": 152084,
+   "seconds": 312
+  },
+  {
+   "region": "france",
+   "url": "https://download.geofabrik.de/europe/france-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:44:12 GMT",
+   "bytes": 5133525686,
+   "exported": 2390511,
+   "kept": {
+    "restaurant": 93420,
+    "attraction": 209495,
+    "landmark": 8641
+   },
+   "unnamed": 232921,
+   "seconds": 731
+  },
+  {
+   "region": "andalucia",
+   "url": "https://download.geofabrik.de/europe/spain/andalucia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:47:32 GMT",
+   "bytes": 199444372,
+   "exported": 196977,
+   "kept": {
+    "restaurant": 11982,
+    "attraction": 17175,
+    "landmark": 803
+   },
+   "unnamed": 68594,
+   "seconds": 53
+  },
+  {
+   "region": "canary-islands",
+   "url": "https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf",
+   "lastModified": "Fri, 11 Dec 2026 23:57:23 GMT",
+   "bytes": 60977209,
+   "exported": 77775,
+   "kept": {
+    "restaurant": 5757,
+    "attraction": 4267,
+    "landmark": 341
+   },
+   "unnamed": 20787,
+   "seconds": 13
+  },
+  {
+   "region": "morocco",
+   "url": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf",
+   "lastModified": "Fri, 11 Dec 2026 23:58:08 GMT",
+   "bytes": 245185080,
+   "exported": 82473,
+   "kept": {
+    "restaurant": 9301,
+    "attraction": 4263,
+    "landmark": 126
+   },
+   "unnamed": 18149,
+   "seconds": 54
+  },
+  {
+   "region": "egypt",
+   "url": "https://download.geofabrik.de/africa/egypt-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:00:05 GMT",
+   "bytes": 179472623,
+   "exported": 54367,
+   "kept": {
+    "restaurant": 2791,
+    "attraction": 3068,
+    "landmark": 310
+   },
+   "unnamed": 19798,
+   "seconds": 55
+  },
+  {
+   "region": "portugal",
+   "url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:30:47 GMT",
+   "bytes": 430761609,
+   "exported": 355134,
+   "kept": {
+    "restaurant": 27396,
+    "attraction": 23434,
+    "landmark": 1562
+   },
+   "unnamed": 81253,
+   "seconds": 89
+  },
+  {
+   "region": "greece",
+   "url": "https://download.geofabrik.de/europe/greece-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 01:00:08 GMT",
+   "bytes": 343850010,
+   "exported": 206207,
+   "kept": {
+    "restaurant": 22433,
+    "attraction": 20960,
+    "landmark": 1400
+   },
+   "unnamed": 31718,
+   "seconds": 69
+  },
+  {
+   "region": "iceland",
+   "url": "https://download.geofabrik.de/europe/iceland-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:34:50 GMT",
+   "bytes": 65037165,
+   "exported": 155056,
+   "kept": {
+    "restaurant": 665,
+    "attraction": 1803,
+    "landmark": 821
+   },
+   "unnamed": 1999,
+   "seconds": 18
+  },
+  {
+   "region": "netherlands",
+   "url": "https://download.geofabrik.de/europe/netherlands-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:45:15 GMT",
+   "bytes": 1416392746,
+   "exported": 899843,
+   "kept": {
+    "restaurant": 23297,
+    "attraction": 21402,
+    "landmark": 837
+   },
+   "unnamed": 103908,
+   "seconds": 199
+  },
+  {
+   "region": "brandenburg",
+   "url": "https://download.geofabrik.de/europe/germany/brandenburg-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:59:38 GMT",
+   "bytes": 298425799,
+   "exported": 105926,
+   "kept": {
+    "restaurant": 9902,
+    "attraction": 11801,
+    "landmark": 1023
+   },
+   "unnamed": 20343,
+   "seconds": 40
+  },
+  {
+   "region": "czech-republic",
+   "url": "https://download.geofabrik.de/europe/czech-republic-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:53:07 GMT",
+   "bytes": 955561296,
+   "exported": 386889,
+   "kept": {
+    "restaurant": 16084,
+    "attraction": 24703,
+    "landmark": 3395
+   },
+   "unnamed": 78666,
+   "seconds": 91
+  },
+  {
+   "region": "austria",
+   "url": "https://download.geofabrik.de/europe/austria-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:37:17 GMT",
+   "bytes": 817802048,
+   "exported": 389190,
+   "kept": {
+    "restaurant": 18337,
+    "attraction": 30034,
+    "landmark": 8549
+   },
+   "unnamed": 39279,
+   "seconds": 59
+  },
+  {
+   "region": "nord-est",
+   "url": "https://download.geofabrik.de/europe/italy/nord-est-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:48:35 GMT",
+   "bytes": 628597540,
+   "exported": 290489,
+   "kept": {
+    "restaurant": 21997,
+    "attraction": 31796,
+    "landmark": 3853
+   },
+   "unnamed": 61863,
+   "seconds": 43
+  },
+  {
+   "region": "bolivia",
+   "url": "https://download.geofabrik.de/south-america/bolivia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:25:31 GMT",
+   "bytes": 175736275,
+   "exported": 205149,
+   "kept": {
+    "restaurant": 3607,
+    "attraction": 9887,
+    "landmark": 994
+   },
+   "unnamed": 9685,
+   "seconds": 16
+  },
+  {
+   "region": "peru",
+   "url": "https://download.geofabrik.de/south-america/peru-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:25:42 GMT",
+   "bytes": 259091151,
+   "exported": 177277,
+   "kept": {
+    "restaurant": 11364,
+    "attraction": 19568,
+    "landmark": 1934
+   },
+   "unnamed": 52841,
+   "seconds": 41
+  },
+  {
+   "region": "ecuador",
+   "url": "https://download.geofabrik.de/south-america/ecuador-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:25:27 GMT",
+   "bytes": 126197666,
+   "exported": 85096,
+   "kept": {
+    "restaurant": 10174,
+    "attraction": 9675,
+    "landmark": 314
+   },
+   "unnamed": 10535,
+   "seconds": 14
+  },
+  {
+   "region": "colombia",
+   "url": "https://download.geofabrik.de/south-america/colombia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:25:54 GMT",
+   "bytes": 335846229,
+   "exported": 190114,
+   "kept": {
+    "restaurant": 14265,
+    "attraction": 16440,
+    "landmark": 254
+   },
+   "unnamed": 29237,
+   "seconds": 24
+  },
+  {
+   "region": "kenya",
+   "url": "https://download.geofabrik.de/africa/kenya-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:02:25 GMT",
+   "bytes": 352219459,
+   "exported": 54940,
+   "kept": {
+    "restaurant": 2384,
+    "attraction": 4163,
+    "landmark": 88
+   },
+   "unnamed": 1581,
+   "seconds": 60
+  },
+  {
+   "region": "south-africa",
+   "url": "https://download.geofabrik.de/africa/south-africa-latest.osm.pbf",
+   "lastModified": "Fri, 11 Dec 2026 23:57:59 GMT",
+   "bytes": 425955128,
+   "exported": 253604,
+   "kept": {
+    "restaurant": 5362,
+    "attraction": 9282,
+    "landmark": 1412
+   },
+   "unnamed": 11941,
+   "seconds": 65
+  },
+  {
+   "region": "mongolia",
+   "url": "https://download.geofabrik.de/asia/mongolia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:22:17 GMT",
+   "bytes": 62686479,
+   "exported": 35003,
+   "kept": {
+    "restaurant": 1058,
+    "attraction": 1754,
+    "landmark": 47
+   },
+   "unnamed": 2098,
+   "seconds": 7
+  },
+  {
+   "region": "kanto",
+   "url": "https://download.geofabrik.de/asia/japan/kanto-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:13:40 GMT",
+   "bytes": 530668589,
+   "exported": 248774,
+   "kept": {
+    "restaurant": 40895,
+    "attraction": 61666,
+    "landmark": 627
+   },
+   "unnamed": 51236,
+   "seconds": 69
+  },
+  {
+   "region": "kansai",
+   "url": "https://download.geofabrik.de/asia/japan/kansai-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:16:17 GMT",
+   "bytes": 357278885,
+   "exported": 174041,
+   "kept": {
+    "restaurant": 31092,
+    "attraction": 33212,
+    "landmark": 620
+   },
+   "unnamed": 25432,
+   "seconds": 89
+  },
+  {
+   "region": "thailand",
+   "url": "https://download.geofabrik.de/asia/thailand-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:16:35 GMT",
+   "bytes": 331465504,
+   "exported": 287895,
+   "kept": {
+    "restaurant": 26628,
+    "attraction": 15058,
+    "landmark": 590
+   },
+   "unnamed": 19601,
+   "seconds": 44
+  },
+  {
+   "region": "laos",
+   "url": "https://download.geofabrik.de/asia/laos-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:17:06 GMT",
+   "bytes": 54291410,
+   "exported": 32150,
+   "kept": {
+    "restaurant": 2800,
+    "attraction": 1120,
+    "landmark": 246
+   },
+   "unnamed": 2592,
+   "seconds": 15
+  },
+  {
+   "region": "vietnam",
+   "url": "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:17:14 GMT",
+   "bytes": 335530888,
+   "exported": 153244,
+   "kept": {
+    "restaurant": 17956,
+    "attraction": 8997,
+    "landmark": 142
+   },
+   "unnamed": 12629,
+   "seconds": 86
+  },
+  {
+   "region": "new-zealand",
+   "url": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:04:44 GMT",
+   "bytes": 407489772,
+   "exported": 301160,
+   "kept": {
+    "restaurant": 7411,
+    "attraction": 18727,
+    "landmark": 10096
+   },
+   "unnamed": 49759,
+   "seconds": 77
+  },
+  {
+   "region": "california",
+   "url": "https://download.geofabrik.de/north-america/us/california-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 01:07:34 GMT",
+   "bytes": 1340327599,
+   "exported": 361128,
+   "kept": {
+    "restaurant": 29153,
+    "attraction": 35955,
+    "landmark": 4667
+   },
+   "unnamed": 56316,
+   "seconds": 249
+  },
+  {
+   "region": "florida",
+   "url": "https://download.geofabrik.de/north-america/us/florida-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 01:11:07 GMT",
+   "bytes": 663680518,
+   "exported": 414793,
+   "kept": {
+    "restaurant": 9398,
+    "attraction": 15633,
+    "landmark": 251
+   },
+   "unnamed": 36178,
+   "seconds": 76
+  },
+  {
+   "region": "belgium",
+   "url": "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:35:50 GMT",
+   "bytes": 701272237,
+   "exported": 297124,
+   "kept": {
+    "restaurant": 13915,
+    "attraction": 20745,
+    "landmark": 567
+   },
+   "unnamed": 70849,
+   "seconds": 152
+  },
+  {
+   "region": "switzerland",
+   "url": "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:36:03 GMT",
+   "bytes": 553297101,
+   "exported": 227342,
+   "kept": {
+    "restaurant": 18839,
+    "attraction": 18835,
+    "landmark": 6155
+   },
+   "unnamed": 51596,
+   "seconds": 164
+  },
+  {
+   "region": "nord-ovest",
+   "url": "https://download.geofabrik.de/europe/italy/nord-ovest/nord-ovest-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:49:04 GMT",
+   "bytes": 597586289,
+   "exported": 364217,
+   "kept": {
+    "restaurant": 29112,
+    "attraction": 40479,
+    "landmark": 3697
+   },
+   "unnamed": 90476,
+   "seconds": 66
+  },
+  {
+   "region": "freiburg-regbez",
+   "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:54:38 GMT",
+   "bytes": 161057038,
+   "exported": 47360,
+   "kept": {
+    "restaurant": 3832,
+    "attraction": 6072,
+    "landmark": 741
+   },
+   "unnamed": 8578,
+   "seconds": 80
+  },
+  {
+   "region": "tuebingen-regbez",
+   "url": "https://download.geofabrik.de/europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:53:37 GMT",
+   "bytes": 129513327,
+   "exported": 39332,
+   "kept": {
+    "restaurant": 2680,
+    "attraction": 4782,
+    "landmark": 653
+   },
+   "unnamed": 7894,
+   "seconds": 32
+  },
+  {
+   "region": "extremadura",
+   "url": "https://download.geofabrik.de/europe/spain/extremadura/extremadura-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:47:44 GMT",
+   "bytes": 40465518,
+   "exported": 53640,
+   "kept": {
+    "restaurant": 998,
+    "attraction": 3488,
+    "landmark": 96
+   },
+   "unnamed": 7914,
+   "seconds": 20
+  },
+  {
+   "region": "turkey",
+   "url": "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:31:47 GMT",
+   "bytes": 656506579,
+   "exported": 374011,
+   "kept": {
+    "restaurant": 25445,
+    "attraction": 32309,
+    "landmark": 2431
+   },
+   "unnamed": 60122,
+   "seconds": 283
+  },
+  {
+   "region": "niedersachsen",
+   "url": "https://download.geofabrik.de/europe/germany/niedersachsen/niedersachsen-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:59:44 GMT",
+   "bytes": 512100390,
+   "exported": 221915,
+   "kept": {
+    "restaurant": 10143,
+    "attraction": 16821,
+    "landmark": 2489
+   },
+   "unnamed": 22562,
+   "seconds": 108
+  },
+  {
+   "region": "muenster-regbez",
+   "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:56:01 GMT",
+   "bytes": 141268894,
+   "exported": 51874,
+   "kept": {
+    "restaurant": 2319,
+    "attraction": 3678,
+    "landmark": 220
+   },
+   "unnamed": 6961,
+   "seconds": 40
+  },
+  {
+   "region": "koeln-regbez",
+   "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/koeln-regbez/koeln-regbez-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:56:11 GMT",
+   "bytes": 225770786,
+   "exported": 71710,
+   "kept": {
+    "restaurant": 5578,
+    "attraction": 7940,
+    "landmark": 538
+   },
+   "unnamed": 22912,
+   "seconds": 44
+  },
+  {
+   "region": "duesseldorf-regbez",
+   "url": "https://download.geofabrik.de/europe/germany/nordrhein-westfalen/duesseldorf-regbez/duesseldorf-regbez-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:55:50 GMT",
+   "bytes": 218001736,
+   "exported": 65917,
+   "kept": {
+    "restaurant": 5500,
+    "attraction": 5824,
+    "landmark": 510
+   },
+   "unnamed": 18995,
+   "seconds": 56
+  },
+  {
+   "region": "sachsen",
+   "url": "https://download.geofabrik.de/europe/germany/sachsen/sachsen-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:57:35 GMT",
+   "bytes": 270759421,
+   "exported": 200085,
+   "kept": {
+    "restaurant": 5094,
+    "attraction": 11131,
+    "landmark": 1754
+   },
+   "unnamed": 32140,
+   "seconds": 41
+  },
+  {
+   "region": "sachsen-anhalt",
+   "url": "https://download.geofabrik.de/europe/germany/sachsen-anhalt/sachsen-anhalt-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:56:26 GMT",
+   "bytes": 178471541,
+   "exported": 57625,
+   "kept": {
+    "restaurant": 2444,
+    "attraction": 8195,
+    "landmark": 1032
+   },
+   "unnamed": 10298,
+   "seconds": 49
+  },
+  {
+   "region": "thueringen",
+   "url": "https://download.geofabrik.de/europe/germany/thueringen/thueringen-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:56:32 GMT",
+   "bytes": 160908454,
+   "exported": 77225,
+   "kept": {
+    "restaurant": 2864,
+    "attraction": 9734,
+    "landmark": 2163
+   },
+   "unnamed": 18426,
+   "seconds": 17
+  },
+  {
+   "region": "mecklenburg-vorpommern",
+   "url": "https://download.geofabrik.de/europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:59:20 GMT",
+   "bytes": 129153194,
+   "exported": 74104,
+   "kept": {
+    "restaurant": 2635,
+    "attraction": 5399,
+    "landmark": 351
+   },
+   "unnamed": 6652,
+   "seconds": 48
+  },
+  {
+   "region": "oberpfalz",
+   "url": "https://download.geofabrik.de/europe/germany/bayern/oberpfalz/oberpfalz-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:58:34 GMT",
+   "bytes": 85932875,
+   "exported": 69084,
+   "kept": {
+    "restaurant": 1712,
+    "attraction": 4083,
+    "landmark": 513
+   },
+   "unnamed": 4126,
+   "seconds": 13
+  },
+  {
+   "region": "dolnoslaskie",
+   "url": "https://download.geofabrik.de/europe/poland/dolnoslaskie/dolnoslaskie-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:34:09 GMT",
+   "bytes": 183067843,
+   "exported": 84132,
+   "kept": {
+    "restaurant": 2200,
+    "attraction": 7403,
+    "landmark": 1256
+   },
+   "unnamed": 10614,
+   "seconds": 50
+  },
+  {
+   "region": "lubuskie",
+   "url": "https://download.geofabrik.de/europe/poland/lubuskie/lubuskie-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:32:59 GMT",
+   "bytes": 63401374,
+   "exported": 36790,
+   "kept": {
+    "restaurant": 650,
+    "attraction": 3248,
+    "landmark": 162
+   },
+   "unnamed": 5484,
+   "seconds": 13
+  },
+  {
+   "region": "wielkopolskie",
+   "url": "https://download.geofabrik.de/europe/poland/wielkopolskie/wielkopolskie-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:34:48 GMT",
+   "bytes": 160184225,
+   "exported": 103212,
+   "kept": {
+    "restaurant": 1895,
+    "attraction": 5876,
+    "landmark": 186
+   },
+   "unnamed": 21874,
+   "seconds": 31
+  },
+  {
+   "region": "zachodniopomorskie",
+   "url": "https://download.geofabrik.de/europe/poland/zachodniopomorskie/zachodniopomorskie-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:34:43 GMT",
+   "bytes": 98462982,
+   "exported": 51875,
+   "kept": {
+    "restaurant": 1561,
+    "attraction": 4482,
+    "landmark": 158
+   },
+   "unnamed": 8936,
+   "seconds": 34
+  },
+  {
+   "region": "slovakia",
+   "url": "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:38:05 GMT",
+   "bytes": 349131494,
+   "exported": 119298,
+   "kept": {
+    "restaurant": 6243,
+    "attraction": 9181,
+    "landmark": 3078
+   },
+   "unnamed": 14396,
+   "seconds": 65
+  },
+  {
+   "region": "hungary",
+   "url": "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:38:17 GMT",
+   "bytes": 332724997,
+   "exported": 121539,
+   "kept": {
+    "restaurant": 7185,
+    "attraction": 14740,
+    "landmark": 1708
+   },
+   "unnamed": 16286,
+   "seconds": 120
+  },
+  {
+   "region": "slovenia",
+   "url": "https://download.geofabrik.de/europe/slovenia/slovenia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:35:14 GMT",
+   "bytes": 315279094,
+   "exported": 46601,
+   "kept": {
+    "restaurant": 2293,
+    "attraction": 5207,
+    "landmark": 704
+   },
+   "unnamed": 4868,
+   "seconds": 54
+  },
+  {
+   "region": "croatia",
+   "url": "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:30:54 GMT",
+   "bytes": 202877113,
+   "exported": 95150,
+   "kept": {
+    "restaurant": 9360,
+    "attraction": 7162,
+    "landmark": 1255
+   },
+   "unnamed": 17012,
+   "seconds": 77
+  },
+  {
+   "region": "chile",
+   "url": "https://download.geofabrik.de/south-america/chile/chile-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:25:02 GMT",
+   "bytes": 353575335,
+   "exported": 214921,
+   "kept": {
+    "restaurant": 9279,
+    "attraction": 20090,
+    "landmark": 1680
+   },
+   "unnamed": 29518,
+   "seconds": 72
+  },
+  {
+   "region": "tanzania",
+   "url": "https://download.geofabrik.de/africa/tanzania/tanzania-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:01:45 GMT",
+   "bytes": 707002341,
+   "exported": 46207,
+   "kept": {
+    "restaurant": 2528,
+    "attraction": 1910,
+    "landmark": 33
+   },
+   "unnamed": 3794,
+   "seconds": 242
+  },
+  {
+   "region": "uganda",
+   "url": "https://download.geofabrik.de/africa/uganda/uganda-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:00:38 GMT",
+   "bytes": 372439530,
+   "exported": 49526,
+   "kept": {
+    "restaurant": 1427,
+    "attraction": 1395,
+    "landmark": 80
+   },
+   "unnamed": 2972,
+   "seconds": 29
+  },
+  {
+   "region": "mozambique",
+   "url": "https://download.geofabrik.de/africa/mozambique/mozambique-latest.osm.pbf",
+   "lastModified": "Fri, 11 Dec 2026 23:59:55 GMT",
+   "bytes": 256927351,
+   "exported": 31239,
+   "kept": {
+    "restaurant": 404,
+    "attraction": 951,
+    "landmark": 30
+   },
+   "unnamed": 1045,
+   "seconds": 154
+  },
+  {
+   "region": "swaziland",
+   "url": "https://download.geofabrik.de/africa/swaziland/swaziland-latest.osm.pbf",
+   "lastModified": "Fri, 11 Dec 2026 23:59:22 GMT",
+   "bytes": 30867273,
+   "exported": 4166,
+   "kept": {
+    "restaurant": 47,
+    "attraction": 108,
+    "landmark": 2
+   },
+   "unnamed": 133,
+   "seconds": 7
+  },
+  {
+   "region": "myanmar",
+   "url": "https://download.geofabrik.de/asia/myanmar/myanmar-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:22:32 GMT",
+   "bytes": 290458087,
+   "exported": 119163,
+   "kept": {
+    "restaurant": 6236,
+    "attraction": 4901,
+    "landmark": 101
+   },
+   "unnamed": 2991,
+   "seconds": 66
+  },
+  {
+   "region": "cambodia",
+   "url": "https://download.geofabrik.de/asia/cambodia/cambodia-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:17:23 GMT",
+   "bytes": 41523576,
+   "exported": 48243,
+   "kept": {
+    "restaurant": 3735,
+    "attraction": 2015,
+    "landmark": 97
+   },
+   "unnamed": 2403,
+   "seconds": 11
+  },
+  {
+   "region": "malaysia-singapore-brunei",
+   "url": "https://download.geofabrik.de/asia/malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:05:36 GMT",
+   "bytes": 254739269,
+   "exported": 141040,
+   "kept": {
+    "restaurant": 27913,
+    "attraction": 10348,
+    "landmark": 1634
+   },
+   "unnamed": 11462,
+   "seconds": 61
+  },
+  {
+   "region": "guangxi",
+   "url": "https://download.geofabrik.de/asia/china/guangxi/guangxi-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:18:51 GMT",
+   "bytes": 56885230,
+   "exported": 50439,
+   "kept": {
+    "restaurant": 1834,
+    "attraction": 2660,
+    "landmark": 50
+   },
+   "unnamed": 2375,
+   "seconds": 17
+  },
+  {
+   "region": "hainan",
+   "url": "https://download.geofabrik.de/asia/china/hainan/hainan-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:33:21 GMT",
+   "bytes": 10278712,
+   "exported": 10732,
+   "kept": {
+    "restaurant": 392,
+    "attraction": 541,
+    "landmark": 43
+   },
+   "unnamed": 866,
+   "seconds": 5
+  },
+  {
+   "region": "chubu",
+   "url": "https://download.geofabrik.de/asia/japan/chubu/chubu-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:12:29 GMT",
+   "bytes": 524460153,
+   "exported": 188953,
+   "kept": {
+    "restaurant": 14244,
+    "attraction": 32622,
+    "landmark": 898
+   },
+   "unnamed": 15240,
+   "seconds": 282
+  },
+  {
+   "region": "tohoku",
+   "url": "https://download.geofabrik.de/asia/japan/tohoku/tohoku-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:10:03 GMT",
+   "bytes": 314262836,
+   "exported": 108866,
+   "kept": {
+    "restaurant": 12424,
+    "attraction": 16640,
+    "landmark": 388
+   },
+   "unnamed": 9644,
+   "seconds": 146
+  },
+  {
+   "region": "chugoku",
+   "url": "https://download.geofabrik.de/asia/japan/chugoku/chugoku-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:10:53 GMT",
+   "bytes": 239787046,
+   "exported": 80276,
+   "kept": {
+    "restaurant": 4686,
+    "attraction": 8784,
+    "landmark": 251
+   },
+   "unnamed": 6745,
+   "seconds": 61
+  },
+  {
+   "region": "shikoku",
+   "url": "https://download.geofabrik.de/asia/japan/shikoku/shikoku-latest.osm.pbf",
+   "lastModified": "Sat, 12 Dec 2026 00:14:20 GMT",
+   "bytes": 92833700,
+   "exported": 54673,
+   "kept": {
+    "restaurant": 1864,
+    "attraction": 4776,
+    "landmark": 233
+   },
+   "unnamed": 4358,
+   "seconds": 52
+  }
+ ],
+ "stats": {
+  "bytes": 74213406,
+  "shards": 15468,
+  "layers": {
+   "food": {
+    "category": "restaurant",
+    "filters": [
+     "n/amenity=restaurant,cafe"
+    ],
+    "tiling": {
+     "layer": "food",
+     "precision": 5,
+     "shardPrecision": 3
+    },
+    "records": 729383,
+    "byType": {
+     "node": 729383,
+     "way": 0,
+     "relation": 0
+    },
+    "tileEntries": 729476,
+    "bigElements": 0,
+    "bigExtentKm": 2,
+    "oversizeElements": 0,
+    "maxElementTiles": 64,
+    "tiles": 73323,
+    "coveredCells": 7042567,
+    "shards": 7561,
+    "bytes": 46004403,
+    "tileGzBytes": {
+     "p50": 172,
+     "p90": 755,
+     "p99": 4490,
+     "max": 110720
+    },
+    "tileRecords": {
+     "p50": 2,
+     "p90": 17,
+     "p99": 132,
+     "max": 3272
+    }
+   },
+   "attraction": {
+    "category": "attraction",
+    "filters": [
+     "n/tourism=*attraction",
+     "n/tourism=*viewpoint",
+     "n/tourism=*zoo",
+     "n/tourism=*theme_park",
+     "n/tourism=*aquarium",
+     "n/tourism=*museum",
+     "n/tourism=*gallery",
+     "n/historic=*castle",
+     "n/historic=*fort",
+     "n/historic=*monument",
+     "n/historic=*ruins",
+     "n/historic=*archaeological_site",
+     "n/historic=*tower",
+     "n/historic=*palace",
+     "n/historic=*temple",
+     "w/historic=*castle",
+     "w/historic=*fort",
+     "w/historic=*archaeological_site",
+     "w/leisure=*park",
+     "w/leisure=*garden",
+     "w/leisure=*nature_reserve",
+     "n/amenity=*marketplace",
+     "n/amenity=*theatre",
+     "n/amenity=*arts_centre",
+     "n/amenity=*public_bath",
+     "w/amenity=*marketplace",
+     "w/amenity=*theatre",
+     "w/amenity=*arts_centre",
+     "w/amenity=*public_bath",
+     "n/natural=*waterfall",
+     "n/natural=*hot_spring",
+     "n/waterway=waterfall",
+     "w/natural=beach",
+     "n/amenity=place_of_worship",
+     "w/amenity=place_of_worship",
+     "r/boundary=national_park",
+     "w/boundary=national_park",
+     "w/natural=water",
+     "r/natural=water",
+     "n/natural=beach",
+     "w/tourism=*attraction",
+     "w/tourism=*museum",
+     "w/tourism=*gallery",
+     "w/tourism=*zoo",
+     "w/tourism=*theme_park",
+     "w/tourism=*aquarium",
+     "r/tourism=*attraction",
+     "r/tourism=*museum",
+     "r/tourism=*gallery",
+     "r/tourism=*zoo",
+     "r/tourism=*theme_park",
+     "r/tourism=*aquarium",
+     "w/historic=*palace",
+     "w/historic=*monument",
+     "r/historic=*castle",
+     "r/historic=*fort",
+     "r/historic=*palace",
+     "r/historic=*monument",
+     "r/historic=*archaeological_site",
+     "n/natural=geyser"
+    ],
+    "tiling": {
+     "layer": "attraction",
+     "precision": 4,
+     "shardPrecision": 3
+    },
+    "records": 625368,
+    "byType": {
+     "node": 217642,
+     "way": 405812,
+     "relation": 1914
+    },
+    "tileEntries": 632770,
+    "bigElements": 7303,
+    "bigExtentKm": 2,
+    "oversizeElements": 7,
+    "maxElementTiles": 64,
+    "tiles": 17965,
+    "coveredCells": 222302,
+    "shards": 7558,
+    "bytes": 25319655,
+    "tileGzBytes": {
+     "p50": 317,
+     "p90": 3435,
+     "p99": 12979,
+     "max": 171298
+    },
+    "tileRecords": {
+     "p50": 5,
+     "p90": 93,
+     "p99": 378,
+     "max": 5361
+    }
+   },
+   "landmark": {
+    "category": "landmark",
+    "filters": [
+     "nwr/tourism=*attraction",
+     "nwr/tourism=*viewpoint",
+     "nwr/natural=*peak",
+     "nwr/natural=*rock",
+     "nwr/natural=*volcano",
+     "nwr/natural=*cliff",
+     "nwr/natural=*gorge",
+     "nwr/natural=*valley",
+     "nwr/natural=*cave_entrance",
+     "nwr/natural=*hot_spring",
+     "nwr/natural=*geyser",
+     "nwr/natural=*glacier",
+     "nwr/natural=*arch",
+     "nwr/natural=*ridge"
+    ],
+    "tiling": {
+     "layer": "landmark",
+     "precision": 3,
+     "shardPrecision": 2
+    },
+    "records": 80984,
+    "byType": {
+     "node": 64522,
+     "way": 14655,
+     "relation": 1807
+    },
+    "tileEntries": 81325,
+    "bigElements": 2908,
+    "bigExtentKm": 2,
+    "oversizeElements": 0,
+    "maxElementTiles": 64,
+    "tiles": 929,
+    "coveredCells": 7549,
+    "shards": 349,
+    "bytes": 2889348,
+    "tileGzBytes": {
+     "p50": 686,
+     "p90": 7137,
+     "p99": 37191,
+     "max": 109238
+    },
+    "tileRecords": {
+     "p50": 16,
+     "p90": 205,
+     "p99": 1154,
+     "max": 3755
+    }
+   }
+  }
+ }
+}

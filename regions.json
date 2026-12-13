@@ -1,0 +1,507 @@
+{
+ "note": "The Geofabrik extracts the index is built from, one entry per region. Each is the smallest extract that holds the places the index was checked against; the later ones are neighbour extracts that hold land inside a coarse landmark cell (156 km) of those places (Natural Earth land, public domain, leaves the sea out). Sizes are Geofabrik's Content-Length on 2026-12-12.",
+ "regions": [
+  {
+   "path": "europe/alps",
+   "megabytes": 2346,
+   "stops": [
+    "Zermatt",
+    "Interlaken",
+    "Lucerne"
+   ]
+  },
+  {
+   "path": "europe/france",
+   "megabytes": 5134,
+   "stops": [
+    "Paris"
+   ]
+  },
+  {
+   "path": "europe/spain/andalucia",
+   "megabytes": 199,
+   "stops": [
+    "Cadiz"
+   ]
+  },
+  {
+   "path": "africa/canary-islands",
+   "megabytes": 61,
+   "stops": [
+    "Costa Adeje"
+   ]
+  },
+  {
+   "path": "africa/morocco",
+   "megabytes": 245,
+   "stops": [
+    "Tangier"
+   ]
+  },
+  {
+   "path": "africa/egypt",
+   "megabytes": 179,
+   "stops": [
+    "Luxor"
+   ]
+  },
+  {
+   "path": "europe/portugal",
+   "megabytes": 431,
+   "stops": [
+    "Lisbon"
+   ]
+  },
+  {
+   "path": "europe/greece",
+   "megabytes": 344,
+   "stops": [
+    "Naxos",
+    "Paros"
+   ]
+  },
+  {
+   "path": "europe/iceland",
+   "megabytes": 65,
+   "stops": [
+    "Reykjavik"
+   ]
+  },
+  {
+   "path": "europe/netherlands",
+   "megabytes": 1416,
+   "stops": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "path": "europe/germany/brandenburg",
+   "megabytes": 298,
+   "stops": [
+    "Berlin"
+   ]
+  },
+  {
+   "path": "europe/czech-republic",
+   "megabytes": 956,
+   "stops": [
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/austria",
+   "megabytes": 818,
+   "stops": [
+    "Vienna"
+   ]
+  },
+  {
+   "path": "europe/italy/nord-est",
+   "megabytes": 629,
+   "stops": [
+    "Venice"
+   ]
+  },
+  {
+   "path": "south-america/bolivia",
+   "megabytes": 176,
+   "stops": [
+    "La Paz",
+    "Uyuni"
+   ]
+  },
+  {
+   "path": "south-america/peru",
+   "megabytes": 259,
+   "stops": [
+    "Lima",
+    "Cusco",
+    "Aguas Calientes"
+   ]
+  },
+  {
+   "path": "south-america/ecuador",
+   "megabytes": 126,
+   "stops": [
+    "Quito"
+   ]
+  },
+  {
+   "path": "south-america/colombia",
+   "megabytes": 336,
+   "stops": [
+    "Bogota"
+   ]
+  },
+  {
+   "path": "africa/kenya",
+   "megabytes": 352,
+   "stops": [
+    "Nairobi",
+    "Masai Mara"
+   ]
+  },
+  {
+   "path": "africa/south-africa",
+   "megabytes": 426,
+   "stops": [
+    "Cape Town",
+    "Kruger"
+   ]
+  },
+  {
+   "path": "asia/mongolia",
+   "megabytes": 63,
+   "stops": [
+    "Ulaanbaatar",
+    "Gobi"
+   ]
+  },
+  {
+   "path": "asia/japan/kanto",
+   "megabytes": 531,
+   "stops": [
+    "Tokyo"
+   ]
+  },
+  {
+   "path": "asia/japan/kansai",
+   "megabytes": 357,
+   "stops": [
+    "Kyoto"
+   ]
+  },
+  {
+   "path": "asia/thailand",
+   "megabytes": 331,
+   "stops": [
+    "Bangkok",
+    "Chiang Mai",
+    "Krabi"
+   ]
+  },
+  {
+   "path": "asia/laos",
+   "megabytes": 54,
+   "stops": [
+    "Luang Prabang"
+   ]
+  },
+  {
+   "path": "asia/vietnam",
+   "megabytes": 336,
+   "stops": [
+    "Hanoi",
+    "Hoi An",
+    "Ho Chi Minh City"
+   ]
+  },
+  {
+   "path": "australia-oceania/new-zealand",
+   "megabytes": 407,
+   "stops": [
+    "Queenstown"
+   ]
+  },
+  {
+   "path": "north-america/us/california",
+   "megabytes": 1340,
+   "stops": [
+    "San Francisco",
+    "Los Angeles"
+   ]
+  },
+  {
+   "path": "north-america/us/florida",
+   "megabytes": 664,
+   "stops": [
+    "Orlando"
+   ]
+  },
+  {
+   "path": "europe/belgium/belgium",
+   "megabytes": 701,
+   "stops": [
+    "Paris",
+    "Amsterdam"
+   ]
+  },
+  {
+   "path": "europe/switzerland/switzerland",
+   "megabytes": 553,
+   "stops": [
+    "Zermatt",
+    "Interlaken"
+   ]
+  },
+  {
+   "path": "europe/italy/nord-ovest/nord-ovest",
+   "megabytes": 598,
+   "stops": [
+    "Zermatt",
+    "Interlaken"
+   ]
+  },
+  {
+   "path": "europe/germany/baden-wuerttemberg/freiburg-regbez/freiburg-regbez",
+   "megabytes": 161,
+   "stops": [
+    "Zermatt",
+    "Interlaken"
+   ]
+  },
+  {
+   "path": "europe/germany/baden-wuerttemberg/tuebingen-regbez/tuebingen-regbez",
+   "megabytes": 130,
+   "stops": [
+    "Zermatt",
+    "Interlaken"
+   ]
+  },
+  {
+   "path": "europe/spain/extremadura/extremadura",
+   "megabytes": 40,
+   "stops": [
+    "Cadiz",
+    "Tangier",
+    "Lisbon"
+   ]
+  },
+  {
+   "path": "europe/turkey/turkey",
+   "megabytes": 657,
+   "stops": [
+    "Naxos",
+    "Paros"
+   ]
+  },
+  {
+   "path": "europe/germany/niedersachsen/niedersachsen",
+   "megabytes": 512,
+   "stops": [
+    "Amsterdam",
+    "Berlin"
+   ]
+  },
+  {
+   "path": "europe/germany/nordrhein-westfalen/muenster-regbez/muenster-regbez",
+   "megabytes": 141,
+   "stops": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "path": "europe/germany/nordrhein-westfalen/koeln-regbez/koeln-regbez",
+   "megabytes": 226,
+   "stops": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "path": "europe/germany/nordrhein-westfalen/duesseldorf-regbez/duesseldorf-regbez",
+   "megabytes": 218,
+   "stops": [
+    "Amsterdam"
+   ]
+  },
+  {
+   "path": "europe/germany/sachsen/sachsen",
+   "megabytes": 271,
+   "stops": [
+    "Berlin",
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/germany/sachsen-anhalt/sachsen-anhalt",
+   "megabytes": 178,
+   "stops": [
+    "Berlin",
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/germany/thueringen/thueringen",
+   "megabytes": 161,
+   "stops": [
+    "Berlin"
+   ]
+  },
+  {
+   "path": "europe/germany/mecklenburg-vorpommern/mecklenburg-vorpommern",
+   "megabytes": 129,
+   "stops": [
+    "Berlin"
+   ]
+  },
+  {
+   "path": "europe/germany/bayern/oberpfalz/oberpfalz",
+   "megabytes": 86,
+   "stops": [
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/poland/dolnoslaskie/dolnoslaskie",
+   "megabytes": 183,
+   "stops": [
+    "Berlin",
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/poland/lubuskie/lubuskie",
+   "megabytes": 63,
+   "stops": [
+    "Berlin",
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/poland/wielkopolskie/wielkopolskie",
+   "megabytes": 160,
+   "stops": [
+    "Prague"
+   ]
+  },
+  {
+   "path": "europe/poland/zachodniopomorskie/zachodniopomorskie",
+   "megabytes": 98,
+   "stops": [
+    "Berlin"
+   ]
+  },
+  {
+   "path": "europe/slovakia/slovakia",
+   "megabytes": 349,
+   "stops": [
+    "Vienna"
+   ]
+  },
+  {
+   "path": "europe/hungary/hungary",
+   "megabytes": 333,
+   "stops": [
+    "Vienna"
+   ]
+  },
+  {
+   "path": "europe/slovenia/slovenia",
+   "megabytes": 315,
+   "stops": [
+    "Vienna"
+   ]
+  },
+  {
+   "path": "europe/croatia/croatia",
+   "megabytes": 203,
+   "stops": [
+    "Vienna"
+   ]
+  },
+  {
+   "path": "south-america/chile/chile",
+   "megabytes": 354,
+   "stops": [
+    "La Paz"
+   ]
+  },
+  {
+   "path": "africa/tanzania/tanzania",
+   "megabytes": 707,
+   "stops": [
+    "Nairobi",
+    "Masai Mara"
+   ]
+  },
+  {
+   "path": "africa/uganda/uganda",
+   "megabytes": 372,
+   "stops": [
+    "Masai Mara"
+   ]
+  },
+  {
+   "path": "africa/mozambique/mozambique",
+   "megabytes": 257,
+   "stops": [
+    "Kruger"
+   ]
+  },
+  {
+   "path": "africa/swaziland/swaziland",
+   "megabytes": 31,
+   "stops": [
+    "Kruger"
+   ]
+  },
+  {
+   "path": "asia/myanmar/myanmar",
+   "megabytes": 290,
+   "stops": [
+    "Bangkok",
+    "Chiang Mai",
+    "Luang Prabang"
+   ]
+  },
+  {
+   "path": "asia/cambodia/cambodia",
+   "megabytes": 42,
+   "stops": [
+    "Bangkok",
+    "Ho Chi Minh City",
+    "Hoi An"
+   ]
+  },
+  {
+   "path": "asia/malaysia-singapore-brunei/malaysia-singapore-brunei",
+   "megabytes": 255,
+   "stops": [
+    "Krabi"
+   ]
+  },
+  {
+   "path": "asia/china/guangxi/guangxi",
+   "megabytes": 57,
+   "stops": [
+    "Hanoi"
+   ]
+  },
+  {
+   "path": "asia/china/hainan/hainan",
+   "megabytes": 10,
+   "stops": [
+    "Hoi An"
+   ]
+  },
+  {
+   "path": "asia/japan/chubu/chubu",
+   "megabytes": 524,
+   "stops": [
+    "Tokyo",
+    "Kyoto"
+   ]
+  },
+  {
+   "path": "asia/japan/tohoku/tohoku",
+   "megabytes": 314,
+   "stops": [
+    "Tokyo"
+   ]
+  },
+  {
+   "path": "asia/japan/chugoku/chugoku",
+   "megabytes": 240,
+   "stops": [
+    "Kyoto"
+   ]
+  },
+  {
+   "path": "asia/japan/shikoku/shikoku",
+   "megabytes": 93,
+   "stops": [
+    "Kyoto"
+   ]
+  }
+ ]
+}

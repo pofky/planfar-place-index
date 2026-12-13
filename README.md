@@ -1,0 +1,69 @@
+# planfar-place-index
+
+The method for rebuilding the place index that serves places in PlanFar trip plans (planfar.co.uk). The index is a derived database of OpenStreetMap data. This repository is the "method of making" the derived database, published so that anyone who receives a plan can rebuild the index (Open Database License 1.0, section 4.6 ii).
+
+## Source and licence
+
+- Data: OpenStreetMap contributors, https://www.openstreetmap.org/copyright. The extracts are the regional files from Geofabrik, https://download.geofabrik.de/ (no changes by Geofabrik beyond their cut by region). The index built from them is a derived database and is available under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.
+- Land outlines used to decide which map cells need an extract: Natural Earth "Land", 10m, public domain, https://www.naturalearthdata.com/.
+- Code in this repository (scripts/ and src/): MIT, see LICENSE. The licence of the data is not changed by the code licence.
+
+The index keeps named OSM objects only, with their OSM id, position and the tags the planner reads (src/tile-codec.ts, RECORD_TAGS). It contains no other data.
+
+## What is kept
+
+Three layers, each a list of tag tests (src/filters.ts):
+
+- food: nodes tagged amenity=restaurant or amenity=cafe.
+- attraction: the clauses of CATEGORY_QUERY.attraction (nodes, ways and relations).
+- landmark: the clauses of CATEGORY_QUERY.landmark.
+
+An element needs a name (name, name:en or int_name). A way or relation sits at the centre of its bounding box. One wider than 2 km also keeps its box and is filed in every tile the box touches (src/extent.ts). Tiles are geohash cells (food 5 characters, attraction 4, landmark 3), packed into one shard per parent cell (src/layers.ts, src/tile-codec.ts).
+
+## Rebuild
+
+Needs Node 22 or later, the `osmium` command line tool (osmium-tool, https://osmcode.org/osmium-tool/) and about 10 GB of free disk. One extract is held at a time (the largest, France, is about 5 GB).
+
+```
+npm install
+mkdir -p work/ref
+curl -L -o work/ref/ne_10m_land.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson
+npx tsx scripts/build.mts work --fetch regions.json
+```
+
+This downloads each extract in regions.json from Geofabrik just before it is read, deletes it afterwards, and writes `work/out/<build id>/manifest.json` and one file per shard at `work/out/<build id>/place-index/<build id>/<layer>/<cell>.pfi`. The build id is a hash of the content, so it changes when Geofabrik's extracts change (they are updated daily).
+
+Other forms:
+
+```
+npx tsx scripts/fetch-extracts.mts work europe/switzerland      # download extracts only
+npx tsx scripts/build.mts work                                   # build from extracts already in work/extracts
+npx tsx scripts/build.mts work --keep-spool --fetch regions.json # keep the spool to pack again
+npx tsx scripts/build.mts work --from-spool                      # pack again without a download
+npx tsx scripts/build.mts work --add --fetch regions.json        # read only regions the spool lacks
+```
+
+`npm run typecheck` checks the types. A rebuild today will not match the live build byte for byte, because the extracts have moved on. To reproduce a live build exactly, use the Geofabrik extract of the date listed in its manifest if Geofabrik still offers it, or open an issue on this repository.
+
+## Live build
+
+builds/20261211-d1a4e352.json is the manifest of the build in use: build id, format version, build time, the 67 source extracts (URL, Last-Modified, size, objects kept) and per-layer statistics. builds/20261211-d1a4e352.shards.sha256 holds the SHA-256 of each of its 15,468 shard files.
+
+- Format version 2, built 2026-12-12 (UTC).
+- 67 regions. Extract dates (Last-Modified): 2026-12-11 to 2026-12-12. Each region's exact date is in the manifest.
+- Records: food 729,383, attraction 625,368, landmark 80,984. Shards 15,468, 74,213,406 bytes.
+
+Each new build that goes live gets its manifest added here.
+
+## Layout
+
+```
+regions.json           the extracts the build reads
+scripts/build.mts      the builder
+scripts/poly.mts       Geofabrik .poly boundary parsing and cell coverage
+scripts/land.mts       Natural Earth land test
+scripts/fetch-lib.mts  extract download
+scripts/fetch-extracts.mts
+src/                   geohash, tag filters, clauses, tile and shard codec
+builds/                manifests of live builds
+```
