@@ -45,6 +45,17 @@ npx tsx scripts/build.mts work --add --fetch regions.json        # read only reg
 
 `npm run typecheck` checks the types. A rebuild today will not match the live build byte for byte, because the extracts have moved on. To reproduce a live build exactly, use the Geofabrik extract of the date listed in its manifest if Geofabrik still offers it, or open an issue on this repository.
 
+## Short-lived answer cache
+
+Besides the index, PlanFar keeps copies of answers it gets from the public Overpass API (https://overpass-api.de), which serves OpenStreetMap data. Each copy is one answer to one question, stored under that question and deleted when it expires. Treated as a derived database of OpenStreetMap data under the same licence, the Open Database License 1.0. Its method of making:
+
+- Places around a trip stop: for each layer, every clause of src/filters.ts asked with `(around:<radius>,<lat>,<lng>)`, then `out center <limit>`. Kept 14 days, or 30 days for a named place looked up by name near a point (coordinates rounded to two decimal places).
+- Cable cars, funiculars and lookouts near a summit (aerialway and railway=funicular ways; tourism=viewpoint nodes near the summit). Kept 14 days.
+- An airport by its IATA code (aeroway=aerodrome with that iata tag). Kept 60 days.
+- Whether a point sits on an island, whether two points are joined by a ferry or a sea crossing (place=island, route=ferry). Kept 60 days.
+
+An empty answer is kept 15 minutes only. Ask the same questions of any Overpass instance to rebuild the cache.
+
 ## Live build
 
 builds/20261211-d1a4e352.json is the manifest of the build in use: build id, format version, build time, the 67 source extracts (URL, Last-Modified, size, objects kept) and per-layer statistics. builds/20261211-d1a4e352.shards.sha256 holds the SHA-256 of each of its 15,468 shard files.
