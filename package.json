@@ -8,7 +8,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "fetch": "tsx scripts/fetch-extracts.mts",
-    "build": "tsx scripts/build.mts"
+    "build": "tsx scripts/build.mts",
+    "build-roads": "tsx road/build.mts areas work && tsx road/build.mts pack work"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

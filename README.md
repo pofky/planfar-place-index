@@ -45,6 +45,26 @@ npx tsx scripts/build.mts work --add --fetch regions.json        # read only reg
 
 `npm run typecheck` checks the types. A rebuild today will not match the live build byte for byte, because the extracts have moved on. To reproduce a live build exactly, use the Geofabrik extract of the date listed in its manifest if Geofabrik still offers it, or open an issue on this repository.
 
+## Road times
+
+PlanFar says how long the drive between two towns takes. The times are worked out ahead with the OSRM router over OpenStreetMap roads, and kept as a second derived database of OpenStreetMap data under the same licence, the Open Database License 1.0. Its method of making is in road/.
+
+- Areas: road/roads.json lists the Geofabrik extracts routed together. A drive that leaves its area is missing or longer than it should be.
+- Towns: road/towns.json, 242,591 points chosen from GeoNames (https://www.geonames.org, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): the better known places people live in, thinned so that none is within 3 km of another.
+- Roads: motorway to tertiary with their links, and turn restrictions. No ferries and no car-carrying trains.
+- Pairs: every two towns of an area up to 400 km apart in a straight line. A town with none of those roads within 3 km is listed with no drives.
+- Router: ghcr.io/project-osrm/osrm-backend:v5.27.1 with its own car profile, so no live traffic. Minutes are kept in steps of five.
+
+Needs a Linux host with Docker, about 9 GB of free memory for the largest area and 20 GB of free disk beyond its download.
+
+```
+npm install
+npx tsx road/build.mts areas work     # one area after another, a finished one is skipped
+npx tsx road/build.mts pack work      # writes work/out/<build id>/
+```
+
+builds/20261225-2f7c984a.json is the manifest: the 135 source extracts with their dates (2026-12-25 to 2026-12-27), the rules above, and the SHA-256 of each of its 3,314 shard files. It holds 90,062,853 pairs in 463,261,854 bytes. road/road-codec.ts reads and writes the files.
+
 ## Short-lived answer cache
 
 Besides the index, PlanFar keeps copies of answers it gets from the public Overpass API (https://overpass-api.de), which serves OpenStreetMap data. Each copy is one answer to one question, stored under that question. A copy is fresh for the time given below; after that it is asked again, and the older copy is served only while Overpass does not answer. Treated as a derived database of OpenStreetMap data under the same licence, the Open Database License 1.0. Its method of making:
@@ -77,6 +97,7 @@ scripts/poly.mts       Geofabrik .poly boundary parsing and cell coverage
 scripts/land.mts       Natural Earth land test
 scripts/fetch-lib.mts  extract download
 scripts/fetch-extracts.mts
+road/                  the road-time builder, its areas, towns and codec
 src/                   geohash, tag filters, clauses, tile and shard codec
 builds/                manifests of live builds
 ```

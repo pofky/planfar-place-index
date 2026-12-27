@@ -1,0 +1,27 @@
+{
+ "note": "The road-time build's areas, each a list of Geofabrik extracts merged into one road network before routing, so a drive may cross their borders. A drive that leaves its area is missed or made longer, so areas end at sea or at borders that are closed or crossed by little road. Where a border is open, 'around' lists the neighbours whose roads are routed too, with none of their towns asked, so a drive that is faster across the border is measured across it. 'clipped' has an open border with no neighbour listed and is not built. Sizes are the download sizes on 2026-12-26; the router needs about 27 bytes of memory per byte of major roads (France: 215 MB of roads, 5.7 GB peak), so an area whose roads pass about 290 MB is refused at 8 GB. China with south-east Asia (429 MB) was split at a border few roads cross. Not listed, because they do not fit as one area: the European core (France, Germany, Benelux, the Alps, central and eastern Europe: about 17 GB of extracts) and the United States with Canada (about 19 GB). 'sample' areas were built to prove the method.",
+ "areas": [
+  { "name": "morocco", "extracts": ["africa/morocco"], "sample": true },
+  { "name": "south-korea", "extracts": ["asia/south-korea"], "sample": true },
+  { "name": "japan", "extracts": ["asia/japan"] },
+  { "name": "new-zealand", "extracts": ["australia-oceania/new-zealand"] },
+  { "name": "australia", "extracts": ["australia-oceania/australia"] },
+  { "name": "south-asia", "extracts": ["asia/india", "asia/nepal", "asia/bhutan", "asia/bangladesh", "asia/pakistan", "asia/sri-lanka"] },
+  { "name": "china-north", "extracts": ["asia/china/beijing", "asia/china/tianjin", "asia/china/hebei", "asia/china/shanxi", "asia/china/inner-mongolia", "asia/china/liaoning", "asia/china/jilin", "asia/china/heilongjiang", "asia/china/shandong", "asia/china/henan", "asia/china/shaanxi", "asia/china/gansu", "asia/china/ningxia", "asia/china/qinghai", "asia/china/xinjiang"], "around": ["asia/china/tibet", "asia/china/sichuan", "asia/china/chongqing", "asia/china/hubei", "asia/china/anhui", "asia/china/jiangsu"] },
+  { "name": "china-south", "extracts": ["asia/china/shanghai", "asia/china/jiangsu", "asia/china/zhejiang", "asia/china/anhui", "asia/china/jiangxi", "asia/china/fujian", "asia/china/guangdong", "asia/china/hong-kong", "asia/china/macau", "asia/china/guangxi", "asia/china/hainan", "asia/china/hunan", "asia/china/hubei", "asia/china/guizhou", "asia/china/chongqing", "asia/china/sichuan", "asia/china/yunnan", "asia/china/tibet"], "around": ["asia/china/henan", "asia/china/shaanxi", "asia/china/gansu", "asia/china/qinghai", "asia/china/shandong"] },
+  { "name": "southeast-asia", "extracts": ["asia/thailand", "asia/laos", "asia/vietnam", "asia/cambodia", "asia/myanmar", "asia/malaysia-singapore-brunei"] },
+  { "name": "indonesia-and-philippines", "extracts": ["asia/indonesia", "asia/philippines", "asia/east-timor", "australia-oceania/papua-new-guinea"] },
+  { "name": "west-and-central-asia", "extracts": ["europe/turkey", "europe/georgia", "asia/armenia", "asia/azerbaijan", "asia/gcc-states", "asia/iran", "asia/iraq", "asia/israel-and-palestine", "asia/jordan", "asia/lebanon", "asia/syria", "asia/yemen", "asia/kazakhstan", "asia/kyrgyzstan", "asia/uzbekistan", "asia/tajikistan", "asia/turkmenistan", "asia/afghanistan", "asia/mongolia"], "clipped": true },
+  { "name": "south-america", "extracts": ["south-america"] },
+  { "name": "central-america-and-mexico", "extracts": ["central-america", "north-america/mexico"], "around": ["north-america/us/california", "north-america/us/arizona", "north-america/us/new-mexico", "north-america/us/texas"] },
+  { "name": "north-africa", "extracts": ["africa/algeria", "africa/tunisia", "africa/libya", "africa/egypt"] },
+  { "name": "east-africa", "extracts": ["africa/kenya", "africa/tanzania", "africa/uganda", "africa/rwanda", "africa/burundi"], "around": ["africa/congo-democratic-republic", "africa/malawi", "africa/zambia", "africa/mozambique", "africa/ethiopia", "africa/south-sudan"] },
+  { "name": "southern-africa", "extracts": ["africa/south-africa", "africa/namibia", "africa/botswana", "africa/zimbabwe", "africa/zambia", "africa/mozambique", "africa/malawi", "africa/lesotho", "africa/swaziland"], "around": ["africa/angola", "africa/tanzania", "africa/congo-democratic-republic"] },
+  { "name": "british-isles", "extracts": ["europe/great-britain", "europe/ireland-and-northern-ireland"] },
+  { "name": "iceland", "extracts": ["europe/iceland"] },
+  { "name": "iberia", "extracts": ["europe/spain", "europe/portugal"], "around": ["europe/andorra", "europe/france/aquitaine", "europe/france/midi-pyrenees", "europe/france/languedoc-roussillon"] },
+  { "name": "italy", "extracts": ["europe/italy"], "around": ["europe/switzerland", "europe/austria", "europe/slovenia", "europe/monaco", "europe/france/provence-alpes-cote-d-azur", "europe/france/rhone-alpes"] },
+  { "name": "nordics", "extracts": ["europe/norway", "europe/sweden", "europe/finland", "europe/denmark"], "around": ["europe/germany/schleswig-holstein"] },
+  { "name": "south-east-europe", "extracts": ["europe/greece", "europe/bulgaria", "europe/romania", "europe/serbia", "europe/croatia", "europe/slovenia", "europe/bosnia-herzegovina", "europe/montenegro", "europe/albania", "europe/macedonia", "europe/kosovo"], "around": ["europe/hungary", "europe/austria", "europe/moldova", "europe/italy/nord-est"] }
+ ]
+}
